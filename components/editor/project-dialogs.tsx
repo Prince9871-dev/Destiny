@@ -18,7 +18,6 @@ export function ProjectDialogs({
   dialogType,
   activeProject,
   name,
-  roomId,
   loading,
   close,
   handleNameChange,
@@ -46,9 +45,7 @@ export function ProjectDialogs({
               onChange={(e) => handleNameChange(e.target.value)}
               autoFocus
             />
-            <p className="min-h-4 text-xs text-muted-foreground font-mono">
-              {roomId ? roomId : ""}
-            </p>
+
           </div>
 
           <DialogFooter showCloseButton>
